@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COG Secure Terminal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="gears"></div>
+
+<!-- LOADING -->
+<div id="loading">
+  <p>COG TERMINAL INICIANDO...</p>
+  <div class="bar"><div class="progress"></div></div>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="hidden container">
+  <h1 class="glitch">AGENTE DETECTADA</h1>
+  <p>Marisol Otero Torres</p>
+  <input type="password" id="pass" placeholder="Código COG">
+  <button onclick="checkPass()">CONFIRMAR IDENTIDAD</button>
+  <p id="error"></p>
+</div>
+
+<!-- MAIN PLAYER -->
+<div id="main" class="hidden container">
+  <h1 class="glitch">OPERACIÓN: TE AMO</h1>
+  <p>Objetivo: Enamorar a la agente 💖</p>
+
+  <div class="panel">
+    <p>Estado:</p>
+    <span id="status">LISTA PARA LA MISIÓN...</span>
+  </div>
+
+  <button onclick="playMusic()">▶ ACTIVAR MISIÓN</button>
+  <button onclick="pauseMusic()">⏸ DETENER</button>
+
+  <p id="secret" class="hidden secretText"></p>
+</div>
+
+<!-- HOLOGRAMAS -->
+<img src="photos/david1.png" class="holo h1">
+<img src="photos/david2.png" class="holo h2">
+
+<!-- PROPUESTA FINAL -->
+<div id="proposal" class="hidden proposalScreen">
+  <div class="proposalBox">
+    <h1 class="glitch big">MISIÓN FINAL</h1>
+    <p>Marisol Otero Torres...</p>
+    <p>¿Aceptas ser la compañera de David en esta misión para toda la vida?</p>
+    <button onclick="acceptMission()">ACEPTAR MISIÓN ❤️</button>
+  </div>
+</div>
+
+<audio id="player" src="songs/love.mp3"></audio>
+<audio id="radio" src="radio.mp3"></audio>
+<audio id="voice" src="voice.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
